@@ -5,7 +5,7 @@
 
 https://github.com/user-attachments/assets/336ca4d1-0e41-4b65-b3de-ae0cd5427ad4
 
-
+https://github.com/user-attachments/assets/32be6d5e-d60a-4db4-8557-5a8eab901f2f
 
 An AI-powered resume analyzer that evaluates how well a resume matches a job description, using Google's Gemini LLM to generate a structured, evidence-based intelligence report.
 
